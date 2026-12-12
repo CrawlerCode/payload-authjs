@@ -12,9 +12,11 @@
     "generate:types": "cross-env NODE_OPTIONS=--no-deprecation payload generate:types",
     "lint": "cross-env NODE_OPTIONS=--no-deprecation eslint .",
     "payload": "cross-env NODE_OPTIONS=--no-deprecation payload",
-    "start": "cross-env NODE_OPTIONS=--no-deprecation next start"
+    "start": "cross-env NODE_OPTIONS=--no-deprecation next start",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
+    "@mockatoo/connect-authjs": "^0.4.1",
     "@payloadcms/db-postgres": "catalog:",
     "@payloadcms/next": "catalog:",
     "@payloadcms/richtext-lexical": "catalog:",
@@ -30,6 +32,7 @@
   },
   "devDependencies": {
     "@next/eslint-plugin-next": "^16.4.6",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^24.19.2",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
